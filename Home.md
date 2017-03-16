@@ -1,11 +1,14 @@
+# How to use Rope.cs
+
 Initialize the rope in your Start() function:
 
-        `//create rope object`
-        `ropeData = new RopeData(nodeCount);`
+        
+        //create rope object
+        ropeData = new RopeData(nodeCount);
 
-        `//set start and end node to behave like anchors`
-        `ropeData.SetAnchor(0, true);`
-        `ropeData.SetAnchor(nodeCount-1, true);`
+        //set start and end node to behave like anchors
+        ropeData.SetAnchor(0, true);
+        ropeData.SetAnchor(nodeCount-1, true);
 
 Update the rope each frame within your Update() function:
 
